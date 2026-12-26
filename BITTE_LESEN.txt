@@ -1,0 +1,10 @@
+SCHADENDOKUMENTATION REUTLINGEN – OFFLINE
+
+1. Das ZIP komplett entpacken (iPhone: Dateien-App; Windows/macOS: ZIP entpacken).
+2. Start.html im Browser mit JavaScript öffnen. Alle Dateien im Ordner belassen.
+3. Der PDF-Bericht und alle Fotos, Standbilder und MP4-Ausschnitte lassen sich auch direkt öffnen, unabhängig vom Browser.
+4. Regenrisiko_Reutlingen_Offline.html enthält den eigenständigen Rechner mit gespeicherten Wetterdaten. Nur Wetteraktualisierung und externe Quellen benötigen Internet.
+
+Dateivorschauen (z. B. WhatsApp/iOS) können JavaScript oder HTML-Medien blockieren. In diesem Fall PDF und Medien direkt in Dateien öffnen; die interaktive Rechnung benötigt einen kompatiblen Browser.
+
+Die Filme sind komprimierte, stumme Ausschnitte; keine vollständigen Originalvideos.
